@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name = "buttonA1_text">
+        "Brake Pad Wear Sensor\n\n\nPossible causes:\nThis light often means that your brake pads have been worn down or that your brake fluid is low.\n\nPossible Fixes:\nInspect your brake pads and if they are looking really thin, replace your brake pads as well as the sensor that comes with the pads. If the light remains on, check your "
+                "brake fluid level and quality. If your brake fluid is low, top it up anf if you look in the reservoir under the bonnet and the brake fluid is not yellow in colour, change your brake fluid. If you do not feel comfortable doing either of these, take your car to your nearest mechanic to get the issue resolved. "
+    </string>string
+
+    <string name = "buttonA2_text">
+        "Oil Level Light\n\n\nThis light means that you have low levels of oil in your engine. Continuing to drive with low levels of oil can cause severe engine damage or failure. Park the vehicle safely and check your oil level with the dipstick on if your vehicle does not have on, check on the onboard computer. Once the engine cool add oil to it slowly, while periodically checking the "
+                "oil level. If the light remains on after topping up your oil level, take your vehicle to your nearest mechanic immediately to get the issue resolved. "
+    </string>string
+
+    <string name = "buttonA3_text">
+        "Check Engine Light\n\n\nThe check engine light shows that there is an issue with your vehicle's engine. It is important that you do not ignore this light. You could have a loose petrol cap or a clogged air filter. If you do not have a vehicle diagnostic tool, then it is advised that you take your vehicle to your nearest mechanic to get the issue resolved. "
+    </string>
+
+    <string name = "buttonA4_text">
+        "Door Open \n \n \nThe red open door light is an indicator that one or more doors of the vehicle's doors are not closed.\n\nCauses:\nThe most common reason is that one of the doors, including the boot, may be opened. Another probable cause would be that a door sensor may be faulty. Each door  typically has a switch or sensor that detects whether it is closed. If these sensors "
+                "malfunction, they may falsely indicate that a door is open. A sensor my be out or your actual hinge may be damaged. This damage could occur from an accident or from repetitive slamming the door closed or the vehicle being old. \n\nFixes:\nCheck all the doors and make sure that they are properly closed. They should be able to swing when they are properly latched. If "
+                "the light still remains on after ensuring all the doors are properly closed, it is safe to assume that one or more sensors are closed. If that is the case, take your vehicle to your nearest mechanic to get it inspected. "
+    </string>
+
+    <string name = "buttonA5_text">
+        "Low Battery Light \n \n \nThis lights means that the battery on your vehicle is low and may rest in the vehicle having multiple errors. \n \nCauses: \nThe alternator maybe faulty and is not providing enough charge to the battery, letting it run lo on charge."
+                "Another problem could be that the battery is old and needs replacing or you may have a loose connection on one of the battery terminals.\n \nFixes:\nCheck the battery with a multimeter. If the battery is reading close to 12v, then you may have faulty connections. Make sure the terminals on the battery is clean and reconnect the battery.\" \n"
+                " If your vehicle refuses to start, call a tow truck and get your battery replaced. If possible try and jump start your vehicle. If the light remains on after a moderate length drive, your alternator may need to be replaced. Take your vehicle to your nearest mechanic to get replaced. "
+    </string>
+
+    <string name = "buttonA6_text">
+        "Brake Hold\n \n \n This light means that the brakes are on. This happens when you press the brake pedal hard enough. If you are on a hill, the car wont roll back for a short period of time. This feature can be overridden by pressing the accelerator pedal."
+    </string>
+
+    <string name = "buttonA7_text">
+        "Exterior lighting issue \n \n \n This light indicates that there is an issues relating to the vehicle's headlight or exterior lighting system"
+                "\n\n Causes:\n Burnt-out headlights or taillight bulbs. The most common reason for this light to come on, is that one or more exterior bulbs, such as headlights"
+                ",tail lights, brake lights or turn signal lights, have burnt out. "
+                "\n\n Fixes:\n Inspect the exterior lights. Begin by checking all exterior lights including headlights, tail lights, brake lights, reverse lights and indicator lights and see if they still function."
+                "Replace any burnt out bulbs with the correct bulb types. Check to see if the connections are firmly connected and are secure. Make sure that the connections are corrosion free.  "
+    </string>
+
+    <string name = "buttonA8_text">
+        "Wiper Light\n \n \n This light does not indicate that your car has a fault. This turns on the wipers On your car to wipe away any rain water or any moisture that is on your windshield to improve visibility. "
+    </string>
+
+    <string name = "buttonB1_text">
+        "Automatic Oil Temperature\n\n\nThis warning light is often triggered by the vehicle's transmission oil is reaching higher than normal temperatures.\n\nPossible causes:\nThis light usually appears when the vehicle tows heavy objects, extremely hot weather, long periods of stop-and-go traffic or hard  driving. Ignoring this light may lead to severe transmission damage.\n\n"
+                "Possible Fixes:\nPullover immediately in a safe location to allow the transmission to cool down. If light stays on after the vehicle has cooled down, the transmission will have to be inspected. Take your vehicle to your nearest mechanic to get the issue fixed.  "
+    </string>
+
+    <string name = "buttonB2_text">
+        "Traction Control Light(TCS)\n\n\nThis light indicates that the system has detected a loss of traction. If the light is solid, it could mean that you have turned of traction control or that there is a fault with the system. If the light flashes while you drive, the system is actively working  to "
+                "maintain traction and prevent the wheel slip on slippery surfaces."
+    </string>
+
+    <string name = "buttonB3_text">
+        "Service Light\n \n \nThe yellow service light indicates that your car is due for it's service. This does not mean that your vehicle has an issues. Take it to your dealership or mechanic to get it serviced. "
+    </string>
+
+    <string name = "buttonB4_text">
+        "Automatic Transmission Oil Temperature light\n\n\nThe red A/T OIL TEMP light indicates that your oil temperature in your transmission is too high.\n\nPossible causes:\nThe transmission fluid could be low which can lead to high temperatures. The oil could also be old which makes it work inefficiently. The oil being old could have contaminants, making the fluid perform poorly, making it run hotter and cause the fluid to potentially damaging the transmission internals.\n"
+                "\nPossible Fixes:\n Inspect the transmission fluid level and add fluid if it is low. Make sure you add the correct type of fluid specified in your owner's manual. If the fluid is dirty or contaminated,"
+                "perform a fluid change. This can help improve transmission performance and cooling. Inspect your radiator that is in charge of cooling your transmission. If you have a performance car, you would most likely have a transmission cooler. If you do not feel comfortable opening your transmission or servicing it "
+                "yourself, take your vehicle to your nearest mechanic to get it inspected."
+    </string>
+
+    <string name = "buttonB5_text">
+        "Parking brake Light \n \n \nThis light mans that your handbrake is engaged. It is highly advised that you do not drive while this light is on. Driving with the handbrake on can lead to damage of many drivetrain components."
+    </string>
+
+    <string name = "buttonB6_text">
+        "EV Mode\n \n \n If your car is electric or part electric, this light would illuminate when the electric motors are driving the car and not the petrol/diesel engine."
+    </string>
+
+    <string name = "buttonB7_text">
+        "Headlights \n \n \nThis light indicates that your headlights are on. This does not indicate a problem with your vehicle. "
+    </string>
+
+    <string name = "buttonB8_text">
+        "Wiper Washer Fluid Light\n \n \n"
+                "This light does not indicate that your car has a fault. This is the feature you would use to spray window washer fluid on your windshield to clean it. This also turns on the wipers to remove the liquid off of your windshield. "
+    </string>
+
+    <string name = "buttonC1_text">
+        "Glow Plug Warning Light\n\n\nThis light is only found in diesel vehicles. This light illuminates when you initially turn on the ignition. it means that the engine's combustion chambers are still warming up. You should wait for this light to turn off before starting the engine.  If the light stays on while driving, it indicates that there is a fault wit glow plug system or a more serious issue with the engine management system and if the light flashes, take your car to your nearest mechanic to get the issue resolved."
+    </string>
+
+    <string name = "buttonC2_text">
+        "Traction Control Active\n\n\n This light usually flashes when your wheels are slipping. The vehicle's computer will reduce the power coming from the engine and or brake individual wheels to regain traction. You will often see this light when accelerating hard, driving on wet roads or on sand or gravel. "
+    </string>
+
+    <string name = "buttonC3_text">
+        "Parking Brake Light\n \n \n This light may indicate that your parking brake is on. This light does not mean that you have a problem with your vehicle."
+    </string>
+
+    <string name = "buttonC4_text">
+        "Transmission Waring light\n \n \nWhen this light comes on, it signals that the transmission may not beworking properly. Which could impact the ability to change gears or move efficiently. \n \n"
+                "Possible causes:\nThe transmission fluid could be low, or if your vehicle is really old, the fluid could be old and in need of changing.The transmission fluid is essential for lubricating and cooling the transmission."
+                "Another reason is that the transmission could be overheating or that you one of the sensors in  your transmission may have failed. A malfunctioning sensor can send incorrect information to the vehicle's computer, "
+                "triggering a warning light. Another possibility is that you may have stuck or slipping gears if you have an automatic transmission. Issues like a slipping gear or gears being stuck, could indicate a mechanical or electronic transmission issue.\n\n"
+                "Possible Fixes:\nCheck the level of transmission oil. and check the colour to make sure it is still good. Normal colour should be a bright red. If is not, change your transmission fluid. Dark or burnt smelling fluid may indicate that the fluid needs "
+                "to be changed. If your transmission is overheating, stop driving the vehicle and pull over safely. If you are experiencing any transmission issues, it is advised that you take your car to your mechanic to get fixed.If you do not feel working on your transmission, "
+                "take your car to a mechanic. "
+    </string>
+
+    <string name = "buttonC5_text">
+        "Boot open \n \n \n"
+                " This light means that your boot is open or is not closed properly. "
+    </string>
+
+    <string name = "buttonC6_text">
+        "Keyless Entry or Immobilizer warning light \n \n \n Causes:\nThe most common reason for this light to illuminate is that the vehicle's key fob is not being recognised by the immobilizer system. THic can happen if the battery in the key fob is low and or dead or the key fod isn't in the car."
+                "If the key fob is damaged or malfunctioning,it may not communicate properly with the vehicle's system. If the problem is with the immobilizer system, it will prevent the engine from starting."
+                "\n \nFixes:\nCheck the key fob battery by making sure all the buttons are functioning and still locks and unlocks the vehicle. If it does not, change the battery. If the spare key still works, you may need to change your original key."
+                "If neither key works after replacing the battery, take your car to the nearest mechanic to get the issue diagnosed.  "
+    </string>
+
+    <string name = "buttonC7_text">
+        "Low Beam light \n \n \nThe low beam light in your car refers to the lights that provides an additional less luminous light source to be used in conditions where you need to see the road without blinding "
+                "other drivers. "
+    </string>
+
+    <string name = "buttonC8_text">
+        "Fan Speed Light \n \n \nThis light does indicate a problem with your car. It is the light that tells you where you fan control speed is."
+    </string>
+
+    <string name = "buttonD1_text">
+        "Low Fuel Light\n\n\nThis light indicates that you vehicle is low on fuel. It is highly advised that you refuel your vehicle with the correct fuel. This does not necessarily mean that there is an issue with your vehicle. "
+    </string>
+
+    <string name = "buttonD2_text">
+        "Electronic Stability Program(ESP)\n\n\nThis system helps keep the car stable during cornering. If the system detects  the vehicle starting to skid or lose control it will automatically brake individual wheels of the vehicle to correct it. If the light flashes, the system is actively working to stabilize the vehicle. If the light stays on, the system may be turned off or may be at fault. If you "
+                "are unable to turn the system back on, take your vehicle to your nearest mechanic to get the issue resolved. "
+    </string>
+
+    <string name = "buttonD3_text">
+        "High Oil Temperature Light\n \n \nThe red oil temperature light on your dashboard is an indicator that your engine oil is overheating.\n\nYou may have low coolant levels. If the coolant level is low, add coolant to the reservoir once the engine has cooled down. This may temporarily resolve the issue, but you should investigate the cause of the low level. If the coolant was low "
+                ", inspect for leaks. Check to see if there are any puddles of water under your car. make sure that your AC wasn't on during this time. You may confuse condensed moisture from the A/C uni for leaking coolant on the floor. If there are no leaks, then you may have to take your vehicle nearest mechanic to get it inspected. Other issues could be that you "
+                "have a bad thermostat, which would require engine work or your water pump could have stopped working. Which would also require engine work or removing parts off of the engine, which most people are not comfortable with.  "
+    </string>
+
+    <string name = "buttonD4_text">
+        "Brake warning light \n \n \nThe red brake warning light on your dashboard indicates an issues with the braking system, which requires immediate attention.\n \n \n Common Causes:\n The parking brake could be engaged which is the typical reason that the brake light is on. Sometimes the brake may be slightly engaged which causes the light to come on."
+                "Another reason could be that your brake fluid level is low which could be affecting the brake's performance./n/n Potential Fixes:\n Top up your brae fluid. Open your bonnet and look in the brake reservoir to see if the fluid is low. The reservoir will has markings showing where the fluid should be."
+                "Once topped up, inspect the brake lines for any leaks to find the cause of the low fluid level. If the cause is that the hand brake is engaged, disengage the handbrake before driving off to avoid unnecessary damage.  "
+    </string>
+
+    <string name = "buttonD5_text">
+        "Oil Pressure Light \n \n \n Causes: \nThe most common cause for this light is that oil level in the engine is running low.This can happen due to oil leaks or the engine burning oil. Another reason could be that the oil pump has failed. A clogged oil filter could reduce the oil pressure "
+                "causing the light to turn on. \n \nFixes:\nCheck te oil level immediately. Open your hood and pull out the dip stick. Make sure that the oil level is sitting above the 'min' marking and not above the 'max' marking. If the oil level is on the 'min' marking, add the correct oil. The oil recommended oil will be in the user manual."
+                "Make sure the vehicle is off during this time. If you do not see the dip stick, then your car may measure the oil electronically. Go into your vehicle's settings and try to measure te oil from there, keep your car on. In some cases the car will need to have it's engine running for a while to be able to measure the oil level. If the oil level is correct, take your car to the nearest mechanic to get diagnosed."
+    </string>
+
+    <string name = "buttonD6_text">
+        "Fog Light \n \n \nThis light indicates that your fog lights are on. This is used in low visibility environments, such as fog or mist or really heavy rain. This extra light makes your vehicle more visible to other drivers around you to let them know where you are. "
+    </string>
+
+    <string name = "buttonD7_text">
+        "Air recirculation Button \n \n \n"
+                "This button recirculates the air in the cabin. \n "
+                "Benefits of air circulation: When it is hot, recirculating keeps cooling the same air over and over, so the cabin cools down faster. If you are in an area that smells bad or are behind a vehicle that has a bad smell or is smoking, recirculating the air stops the outside air from coming inside the cabin."
+                "It also reduces dust and air pollution from entering your cabin. It can also help improve the A/C in being more efficient since it doesn't have to consistently cool the hot air outside you cabin." +
+                "\n Try not to use this feature when your windows are foggy because it can trap moisture inside, on long drives as there will be a lack of fresh air making rhe cabin feel stuffy. Try not to use it in cold and or rainy weather because you need flowing air to keep your windows clear and not fog up."
+    </string>
+
+    <string name = "buttonD8_text">
+        "Cold Engine Light \n \n \nThe blue 'cold engine temperature' light in a car indicates that the engine is still cold and has not reached it's optimal operating temperature." +
+                "\n \n \nCauses:\n Cold start conditions. The most common reason for the blue light to be on, is simply that the engine is still reaching operating temperature." +
+                "\n Faulty coolant temperature sensor: If the coolant temperature senor is malfunctioning, it may incorrectly indicate that the engine is cold, causing the blue light to remain on." +
+                " \n \n \n Fixes:\n "
+                "Allow the engine to warm up. Allow the engine to run for a few minutes to see if the lights turns off once it reaches temperature. You can drive the gently for a couple of minutes. This will turn the light off quicker. It is recommended to let a high performance car to warm up until the light goes away until you proceed to drive."
+                "\nThe coolant temperature sensor is at fault, the light will remain on after a moderate drive. Go to your nearest car technician for a diagnosis to get it replaced.  "
+    </string>
+
+    <string name = "buttonE1_text">
+        "Low Tire Pressure Light\n\n\nThis warning light indicates a potential issues with one of your vehicle's tire pressures.\n\nPossible Causes:\nYou may either have low tire pressures in one or more of your tires or you may have an issue with your Tire Pressure Monitoring System(TPMS).\n\nPossible Fixes:\n "
+                "make sure that all your tires have the correct amount of pressure in them. If you are unaware how much pressure should be in each, there is a sticker on the inside of the door hinge or on the inside of where the store closes. "
+    </string>
+
+    <string name = "buttonE2_text">
+        "ABS Light\n\n\nThis light is indicating an issue with the Anti-lock Brake System(ABS).\n\nPossible Causes:\n If your brake fluid is low, this may turn on the light. Brake fluid is essential for effective "
+                "braking, and low levels could affect performance. You could also have worn brake pads. Some vehicles have sensors that can detect worn brake pads. When the pads are too thin, this light may come on.\n\n Possible Fixes:\n "
+                "Check that brake fluid is as the correct level or if you have enough. To do this, locate the brake fluid reservoir, usually in the engine bay, and ensure it is at the recommended level. Inspect the colour of the brake fluid. It should be "
+                "a light yellow colour. If it is not, it is advised that you change your brake fluid. Old and or dirty brake fluid can make braking performance less effective making the light come on. Inspect your brake pads. If your vehicle has sensors for brake pad wear, have your "
+                "the pads checked and replaced if they are worn down. If the light stays on, you may have a faulty ABS module, in that case, take your vehicle to your nearest mechanic to get it replaced. "
+    </string>
+
+    <string name = "buttonE3_text">
+        "Air Bag Light\n \n \nWhen this light comes on, it means there may be a fault in the airbag system ad it is possible that the airbags will not deploy correctly in an accident.\n\n Common Cause:\n"
+                "The airbag system relies on sensors that detect a collision. If one of these sensors fails, it can trigger the airbag light. Another probable and unlikely cause is that you may have a damaged clock spring. The clock "
+                "Unfortunately, when it comes to your airbag system, knowing where or what is wrong exactly is difficult unless you have a reader that can scan for codes. If you do not have one, take your vehicle nearest mechanic to get it inspected. "
+    </string>
+
+    <string name = "buttonE4_text">
+        "Brake Pad Light\n \n \nThis light means that your brake pads are low and is need of replacing."
+    </string>
+
+    <string name = "buttonE5_text">
+        "Auto Headlights \n \n \nThis light means that your headlights will turn on automatically when the vehicle senses that there is not enough light for the driver to see. The headlights will tun on automatically."
+    </string>
+
+    <string name = "buttonE6_text">
+        "Indicator light \n \n \nTHis light does not mean that your car has a fault. It is indicating that your hazards are on. THey are commonly used as a warning to other drivers around you that there is danger ahead or if you break hard enough, it will come on as well. "
+                "In our lovely country, it is also used as a thank you switch. We use it to say thank you to other drivers when they give us a gap in traffic. "
+    </string>
+
+    <string name = "buttonE7_text">
+        "Defrost Button \n \n \nThis button does not indicate that there is a problem with your car. This feature is used to defrost your rear window during cold weather. This problem usually occurs during cold weather."
+    </string>
+
+    <string name = "buttonE8_text">
+        "High Beams \n \n \nThis light does not indicate that you have an issue with your car. This light means that your high beams, or commonly referred, your brights are on. Keeping them on while driving, may lead to blinding drivers on the oncoming lane and in front of you."
+    </string>
+
+    <string name = "AFBtn_text">
+        "Air Filter\n\nStep-By-Step Guide\n\n\n1. Gather Your Supplies.\nNew air filter(check your car's manual for the correct type). Screwdriver or wrench (only needed of the air filter cover is secured by screws or bolts) "
+                    "Gloves. This is optional but recommended to keep your hands clean.\n\n2. Locate the air filter box.\nOpen the hood of your vehicle and locate the air filter housing. It is typically a black plastic box that is located near the front or on the side of the engine."
+                    "Look for a box with clips or screws, usually with a large hard plastic hose leading into the engine\n\n3.Open the air filter box.\nUndo any clips, screws or bolts holding the cover. Carefully lift the cover to expose the air filter.\n\n4. Remove the old air filter.\n"
+                    "Take out the old air filter by lifting it up and out. Note the orientation in the housing, so you can reinsert the new air filter in the same orientation.\n\n5. Inspect the air filter and housing.\nIf the old filter is gray or filled with dust and or debris, it is definitely time to replace "
+                    "it. Wipe out any dust or dirt from the inside of the housing to keep the area clean.\n\n6. Install the new air filter.\nPlace the new air filter in the housing in the same orientation as the old one. Make sure it sits flush with the edges of the box.\n\n7. Secure the air filter box.\nReplace the "
+                    "cover and secure any clips, screw or bolts. Ensure the cover is tightly closed so that no air can bypass the filter.\n\n8. Close the bonnet.\nDouble-check everything and make sure the air box cover is secured, then close the hood. Congratulations on replacing the air filter and maintaining your vehicle. "
+    </string>
+
+    <string name = "BPBtn_text">
+        "Brake Pads\n\nStep-By-Step Guide\n\n\n1.Prepare the vehicle.\nPark the vehicle on a level and flat surface and switch the vehicle off. Engage the handbrake. Loosen the bolts holding the wheel on, of the brakes you will be changing. Do not try and remove the wheels yey.\n\n2. Lift the vehicle.\nUse a jack to lift the vehicle "
+                    "high enough that the wheel is off the ground. Secure the vehicle with jack stands. Make sure the vehicle is stable.\n\n3.Remove the wheel.\nFinish removing the bolds and take off the wheel to access the brake caliper.\n\n4. Remove the brake caliper.\nLocate the caliper bolts and remove them using a socket wrench. Carefully lift the "
+                    "caliper off the brake rotor. Support it with a wire or a bungee cord to avoid putting stress on the brake lines.\n\n5.Remove the old break pads.\nSlide out the old brake pads from the caliper bracket. Take note of the how they are orientated and positioned.\n\n6.Compress the caliper pistons.\n Use "
+                    "a C-clamp or brake pad spreader to push the caliper piston back into the housing, making space for the new pads.\n\n7.Install the new brake pads.\n Place the new brake pads into the caliper bracket, ensuring they are aligned correctly.\n\n8.Reinstall the caliper.\nCarefully position the caliper back over the new pads and secure "
+                    "it by tightening the caliper bolts.\n\n9.Reattach the wheel.\nPut the wheel back on, hand-tighten the wheel bolts, then lower the vehicle and fully tighten the wheel bolts in a crisscross pattern. The reason for lowering the vehicle first, is so that the wheel wont rotate with you as you try and tighten the wheel bolts down.\n\n10.Test the brakes.\nBefore driving, pump the brake pedal "
+                    "a few times to ensure the pads seat correctly and the brake system is working properly. Congratulations on replacing the brake pads on your vehicle and maintaining it yourself. "
+    </string>
+
+    <string name = "WWFBtn_text">
+        "Window Washer Fluid\n\nStep-By-Step Guide\n\n\n1. Get the right Washer fluid.\nBuy washer fluid suitable for your climate. In colder weather, use fluid with antifreeze to prevent freezing. If the fluid in the pipes freeze, it could lead to cracking the pipes that transports the fluid leading to leaks. "
+                    "\n\n2. Locate the washer fluid reservoir.\nOpen the hood of your vehicle and look for the washer fluid reservoir. It will have an icon on the cap of it to indicate that it is the washer fluid reservoir. It is typically a blue cap with an image of water splashing out.\n\n3. Open the cap.\n Remove or open the cap on top of the window washer fluid reservoir. "
+                    "\n\n4. Pour in the Window washer fluid.\n Carefully pour the washing fluid into the reservoir until it reaches the 'full'/max level. Avoid overfilling, as the fluid may spill when you put the cap back on. It is not dangerous to spill the liquid, but it can be messy and a waste.\n\n5. Close the cap and the hood.\n"
+                    "Securely and firmly put the cap back on the reservoir and close the hood. Pull the lever on the stalk on the steering column to test of the fluid comes out of the nozzles and sprays on the windshield. Congratulations on replacing the windshield washer fluid on your vehicle and maintaining it yourself."
+    </string>
+
+    <string name = "no_info_text">
+        "No information available"
+    </string>
+</resources>

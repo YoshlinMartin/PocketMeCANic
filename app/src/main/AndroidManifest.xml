@@ -1,0 +1,33 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FragmentActivity">
+
+        <!-- LoadingPage is the launcher -->
+        <activity
+            android:name="com.example.PocketMeCANiV2.LoadingPage"
+            android:exported="true"
+            android:theme="@style/Theme.FragmentActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.example.PocketMeCANiV2.LandingPage"
+            android:exported="false"
+            android:theme="@style/Theme.FragmentActivity" />
+
+        <activity
+            android:name="com.example.PocketMeCANiV2.MainActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

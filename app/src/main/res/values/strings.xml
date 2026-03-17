@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">PocketMeCANicV2</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="first">First</string>
+    <string name="second">Second</string>
+    <string name="third">Third</string>
+    <string name="frist_fragment">Frist Fragment</string>
+    <string name="first_fragment">First fragment</string>
+    <string name="second_fragment">second fragment</string>
+    <string name="third_fragment">third fragment</string>
+    <string name="dashboard_lights">Dashboard Lights</string>
+    <string name="maintenance">Maintenance</string>
+    <string name="bad_sounds">Bad Sounds</string>
+    <string name="maintenancee">Maintenance</string>
+    <string name="dashboard_lights_label">Dashboard Lights</string>
+    <string name="buttonb2">ButtonB2</string>
+    <string name="buttonb1">ButtonB1</string>
+    <string name="buttone5">ButtonE5</string>
+    <string name="buttonb8">ButtonB8</string>
+    <string name="buttonc7">ButtonC7</string>
+    <string name="buttonc3">ButtonC3</string>
+    <string name="buttone3">ButtonE3</string>
+    <string name="buttond6">ButtonD6</string>
+    <string name="buttond8">ButtonD8</string>
+    <string name="buttonb4">ButtonB4</string>
+    <string name="buttona6">ButtonA6</string>
+    <string name="buttonb6">ButtonB6</string>
+    <string name="buttonb7">ButtonB7</string>
+    <string name="buttonc6">ButtonC6</string>
+    <string name="buttonb3">ButtonB3</string>
+    <string name="buttond4">ButtonD4</string>
+    <string name="buttone6">ButtonE6</string>
+    <string name="buttona5">ButtonA5</string>
+    <string name="buttonc4">ButtonC4</string>
+    <string name="buttone4">ButtonE4</string>
+    <string name="buttona3">ButtonA3</string>
+    <string name="buttona4">ButtonA4</string>
+    <string name="buttond7">ButtonD7</string>
+    <string name="buttonc1">ButtonC1</string>
+    <string name="buttond1">ButtonD1</string>
+    <string name="buttone7">ButtonE7</string>
+    <string name="buttone1">ButtonE1</string>
+    <string name="buttona2">ButtonA2</string>
+    <string name="buttond3">ButtonD3</string>
+    <string name="buttond2">ButtonD2</string>
+    <string name="buttonc8">ButtonC8</string>
+    <string name="buttona7">ButtonA7</string>
+    <string name="buttonb5">ButtonB5</string>
+    <string name="buttonc2">ButtonC2</string>
+    <string name="buttone8">ButtonE8</string>
+    <string name="buttona1">ButtonA1</string>
+    <string name="buttonc5">ButtonC5</string>
+    <string name="buttona8">ButtonA8</string>
+    <string name="buttone2">ButtonE2</string>
+    <string name="buttond5">ButtonD5</string>
+    <string name="this_is_your_popup_information">This is your popup information</string>
+    <string name="bad_soundss">Bad Sounds</string>
+    <string name="mmaintenance">Maintenance</string>
+    <string name="SWYWTLTC">Select what you want to learn to change</string>
+    <string name="air_filter">Air Filter</string>
+    <string name="brake_pads">Brake Pads</string>
+    <string name="window_washer_fluid">Window Washer Fluid</string>
+    <string name="closeBtn">Close</string>
+    <string name="Btnclose">Close</string>
+    <string name="SYDWTH">Sounds You dont want to hear</string>
+    <string name="rod_knock">Rod Knock</string>
+    <string name="rod_knocks">Rod Knock</string>
+    <string name="squeaky_brakes">Squeaky Brakes</string>
+    <string name="PlaySoundBtn1">Play Sound</string>
+    <string name="PlaySoundBtn2">Play Sound</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+
+    <string name="title_activity_loading_page">LoadingPage</string>
+    <string name="mydevlogo">MyDevLogo</string>
+    <string name="openingpage">openingpage</string>
+    <string name="todo">TODO</string>
+    <string name="b1atoil">TODO</string>
+    <string name="cotltswyicb">Click on the light to see what your issue could be</string>
+
+
+
+</resources>
